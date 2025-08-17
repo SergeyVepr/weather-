@@ -2,7 +2,6 @@ import {useSelector} from "react-redux";
 
 
 const Info = () => {
-
     const city = useSelector(state => state.weather.city);
 
     return (
